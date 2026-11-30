@@ -13,17 +13,18 @@ Open to **freelance projects** and **full-time or contract roles** · Brazil, wo
 - **Websites for small businesses:** fast, mobile-first, easy to find on Google, with WhatsApp and contact built in.
 - **Products with AI inside:** apps where the AI does real work and says when it isn't sure.
 - **Web apps and internal systems:** Ruby on Rails or Next.js, with auth, database and deploy.
-- **Data pipelines:** cleaning, modelling and checking data so the numbers can be trusted.
+- **An extra pair of hands for agencies and remote teams:** new features, maintenance and bug fixes on existing Rails or Next.js codebases.
 
 ### Featured work
 
 | Project | What it is | Stack |
 | --- | --- | --- |
 | [**RongAlong**](https://rongalong.vercel.app) | Sing Thai songs without reading Thai: line-by-line romanization and translation, with a warning on the lines where the AI isn't sure and a way for fans to fix them. Live, with accounts and a karaoke mode. | Next.js · Supabase · Claude API · Vercel |
+| [**Prumo**](https://portfolio-gabigarcia.vercel.app/demos/prumo) | Demo site for a clinical pilates studio, with an AI assistant that answers the front-desk questions from the studio's own info and always ends with a booking button. | Next.js · Claude API · Supabase · Vercel |
 | [**Job Tracker**](https://github.com/gabsgarcia/job-tracker) | Kanban board for job applications, with AI quick-add from a job link and stats. | Next.js · TypeScript · Supabase · Claude API |
-| [**Airbnb Rio data project**](https://github.com/gabsgarcia/analytics_engineering_project) | Data engineering and quality checks on the Inside Airbnb dataset for Rio de Janeiro. | Python · SQL |
+| [**Players4Players**](https://github.com/gabsgarcia/players4players) | Platform for gamers with little free time to find partners and schedule co-op sessions, with real-time chat. My Le Wagon final project. | Ruby on Rails · PostgreSQL · Action Cable · Stimulus |
 
-Many other repositories here are livecodes and boilerplates from my classes at Le Wagon.
+More projects and demo sites are on my **[portfolio](https://portfolio-gabigarcia.vercel.app)**. Many other repositories here are livecodes and boilerplates from my classes at Le Wagon.
 
 ### How I work
 
@@ -57,7 +58,7 @@ Many other repositories here are livecodes and boilerplates from my classes at L
 
 Disponível para **projetos freelance** e **vagas CLT ou PJ**, remoto, em português e inglês.
 
-**O que eu faço:** sites rápidos para pequenos negócios, produtos com IA de verdade dentro, sistemas web em Rails ou Next.js e pipelines de dados.
+**O que eu faço:** sites rápidos para pequenos negócios, produtos com IA de verdade dentro, sistemas web em Rails ou Next.js, e parcerias com agências e times remotos (novas features, manutenção e correção de bugs).
 
 **Como eu trabalho:** entendo o problema antes de codar, entrego em partes pequenas com link de prévia a cada mudança, uso IA como ferramenta e reviso tudo o que vai ao ar, sigo um checklist de qualidade antes de publicar e termino cada projeto explicando ao cliente como tudo funciona.
 
